@@ -143,6 +143,25 @@
   .j-linha { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
   dialog .curtir { position: static; margin-top: 12px; flex: none; }
   @media (prefers-reduced-motion: reduce) { .curtir.pulou::before { animation: none; } }
+  .carrinho-add { border: 1.5px solid var(--zap); color: var(--zap); background: none; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .carrinho-add:hover { background: rgba(31, 143, 85, .08); }
+  .carrinho-add[aria-pressed="true"] { background: var(--zap); color: #fff; }
+  dialog .carrinho-add { margin: 18px 0 0 8px; font-size: 16px; padding: 10px 18px; }
+  #carrinho { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(560px, calc(100vw - 24px)); background: var(--papel); color: var(--tinta); border-radius: 16px; box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .45), 0 0 0 1px rgba(34, 50, 77, .12); z-index: 50; padding: 10px 12px; }
+  #carrinho[hidden] { display: none; }
+  .c-linha { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .c-resumo { flex: 1 1 160px; border: none; background: none; text-align: left; cursor: pointer; padding: 4px 2px; font-size: 15px; }
+  .c-resumo b { font-family: var(--mao); font-size: 18px; }
+  .c-resumo span { color: var(--tinta-suave); font-size: 13px; display: block; }
+  #carrinho .zap { font-size: 14px; padding: 9px 14px 9px 11px; }
+  .c-lista { list-style: none; margin: 8px 0 2px; padding: 8px 0 0; border-top: 1px dashed rgba(34, 50, 77, .25); max-height: 40vh; overflow: auto; }
+  .c-lista[hidden] { display: none; }
+  .c-lista li { display: flex; align-items: center; gap: 8px; padding: 5px 0; font-size: 14.5px; }
+  .c-lista .c-nome { flex: 1; line-height: 1.3; }
+  .c-lista .c-preco { font-weight: 700; white-space: nowrap; }
+  .c-lista button { border: 1.5px solid rgba(34, 50, 77, .35); background: none; border-radius: 999px; min-width: 30px; height: 30px; cursor: pointer; font-weight: 700; }
+  .c-lista .c-qtd { min-width: 18px; text-align: center; }
+  body.com-carrinho { padding-bottom: 96px; }
 </style>
 </head>
 <body>
@@ -191,6 +210,13 @@
   <br><span class="olx">Vários destes itens também estão no <a id="link-olx" href="https://www.olx.com.br/perfil/ewerton-86bbefd3" target="_blank" rel="noopener">meu perfil da OLX</a>.</span>
 </footer>
 
+<div id="carrinho" hidden aria-live="polite">
+  <div class="c-linha">
+    <button class="c-resumo" id="c-resumo" aria-expanded="false"><b id="c-total"></b><span id="c-qtd"></span></button>
+    <a class="zap" id="c-zap" data-local="carrinho" target="_blank" rel="noopener">Pedir tudo no WhatsApp</a>
+  </div>
+  <ul class="c-lista" id="c-lista" hidden></ul>
+</div>
 <dialog id="janela" aria-labelledby="j-nome">
   <div class="janela-topo"><button class="fechar" id="fechar">Fechar</button></div>
   <div class="janela-corpo">
@@ -394,6 +420,75 @@ document.querySelectorAll('.nota').forEach(nota => {
 const jCurtir = document.getElementById('j-curtir');
 jCurtir.addEventListener('click', () => { const id = janela.dataset.item; if (id) alternaCurtida(id, jCurtir, 'janela'); });
 atualizaFiltro();
+/* Carrinho: a pessoa junta vários itens e manda uma mensagem só no WhatsApp com todos.
+   Fica no navegador dela (localStorage). O botão "Quero este" de cada item continua igual. */
+let carrinho = {};
+try { carrinho = JSON.parse(localStorage.getItem('desapegos_carrinho') || '{}') || {}; } catch (e) {}
+Object.keys(carrinho).forEach(id => { if (!DADOS[id]) delete carrinho[id]; });
+const dinheiro = n => 'R$ ' + n.toLocaleString('pt-BR');
+const temVarios = id => /cada/i.test(DADOS[id].preco);
+function salvaCarrinho() { try { localStorage.setItem('desapegos_carrinho', JSON.stringify(carrinho)); } catch (e) {} }
+function msgCarrinho() {
+  const linhas = Object.entries(carrinho).map(([id, q]) => {
+    const d = DADOS[id];
+    return q > 1 ? `- ${d.nome}: ${q} unidades (${d.preco})` : `- ${d.nome} (${d.preco.replace(/\s*cada/i, '')})`;
+  });
+  const total = Object.entries(carrinho).reduce((s, [id, q]) => s + (valor(DADOS[id].preco) || 0) * q, 0);
+  return `Oi! Vi seus desapegos e quero estes itens:\n${linhas.join('\n')}\nTotal: ${dinheiro(total)}. Ainda estão disponíveis?`;
+}
+const cx = document.getElementById('carrinho'), cLista = document.getElementById('c-lista'), cResumo = document.getElementById('c-resumo');
+function pintaCarrinho() {
+  const ids = Object.keys(carrinho);
+  const unidades = ids.reduce((s, id) => s + carrinho[id], 0);
+  const total = ids.reduce((s, id) => s + (valor(DADOS[id].preco) || 0) * carrinho[id], 0);
+  cx.hidden = ids.length === 0;
+  document.body.classList.toggle('com-carrinho', ids.length > 0);
+  if (!ids.length) { cLista.hidden = true; cResumo.setAttribute('aria-expanded', 'false'); }
+  document.getElementById('c-total').textContent = `Carrinho: ${dinheiro(total)}`;
+  document.getElementById('c-qtd').textContent = `${unidades} ${unidades === 1 ? 'item' : 'itens'} · ${cLista.hidden ? 'toque para ver' : 'toque para fechar'}`;
+  document.getElementById('c-zap').href = `https://wa.me/${FONE}?text=${encodeURIComponent(msgCarrinho())}`;
+  cLista.innerHTML = '';
+  ids.forEach(id => {
+    const li = document.createElement('li');
+    const nome = document.createElement('span'); nome.className = 'c-nome'; nome.textContent = DADOS[id].nome;
+    const preco = document.createElement('span'); preco.className = 'c-preco'; preco.textContent = dinheiro((valor(DADOS[id].preco) || 0) * carrinho[id]);
+    li.append(nome);
+    if (temVarios(id)) {
+      const menos = document.createElement('button'); menos.textContent = '−'; menos.setAttribute('aria-label', 'Menos uma unidade');
+      const q = document.createElement('span'); q.className = 'c-qtd'; q.textContent = carrinho[id];
+      const mais = document.createElement('button'); mais.textContent = '+'; mais.setAttribute('aria-label', 'Mais uma unidade');
+      menos.addEventListener('click', () => { if (carrinho[id] > 1) { carrinho[id]--; salvaCarrinho(); pintaCarrinho(); } else tiraDoCarrinho(id, 'carrinho'); });
+      mais.addEventListener('click', () => { carrinho[id] = Math.min(carrinho[id] + 1, 9); salvaCarrinho(); pintaCarrinho(); });
+      li.append(menos, q, mais);
+    }
+    const tira = document.createElement('button'); tira.textContent = '×'; tira.setAttribute('aria-label', 'Tirar do carrinho');
+    tira.addEventListener('click', () => tiraDoCarrinho(id, 'carrinho'));
+    li.append(preco, tira);
+    cLista.append(li);
+  });
+  document.querySelectorAll('.carrinho-add').forEach(b => {
+    const id = b.dataset.item || janela.dataset.item, sim = !!(id && carrinho[id]);
+    b.setAttribute('aria-pressed', sim); b.textContent = sim ? '✓ No carrinho' : '+ Carrinho';
+  });
+}
+function poeNoCarrinho(id, onde) { carrinho[id] = carrinho[id] || 1; salvaCarrinho(); registra('carrinho', { item: id, local_clique: onde }); pintaCarrinho(); }
+function tiraDoCarrinho(id, onde) { delete carrinho[id]; salvaCarrinho(); registra('tirou_carrinho', { item: id, local_clique: onde }); pintaCarrinho(); }
+function alternaCarrinho(id, onde) { if (carrinho[id]) tiraDoCarrinho(id, onde); else poeNoCarrinho(id, onde); }
+document.querySelectorAll('.nota').forEach(nota => {
+  const id = nota.dataset.id, b = document.createElement('button');
+  b.className = 'carrinho-add'; b.dataset.item = id; b.type = 'button';
+  nota.querySelector('.acoes').append(b);
+  b.addEventListener('click', e => { e.stopPropagation(); alternaCarrinho(id, 'cartao'); });
+});
+const jCarrinho = document.createElement('button');
+jCarrinho.className = 'carrinho-add'; jCarrinho.id = 'j-carrinho'; jCarrinho.type = 'button';
+document.getElementById('j-zap').after(jCarrinho);
+jCarrinho.addEventListener('click', () => { const id = janela.dataset.item; if (id) alternaCarrinho(id, 'janela'); });
+janela.addEventListener('close', pintaCarrinho);
+document.querySelectorAll('.ver, .carrossel').forEach(el => el.addEventListener('click', () => setTimeout(pintaCarrinho, 0)));
+cResumo.addEventListener('click', () => { cLista.hidden = !cLista.hidden; cResumo.setAttribute('aria-expanded', !cLista.hidden); pintaCarrinho(); });
+document.getElementById('c-zap').addEventListener('click', () => registra('whatsapp', { item: Object.keys(carrinho).join(',').slice(0, 200), local_clique: 'carrinho' }));
+pintaCarrinho();
 if (location.hash && DADOS[location.hash.slice(1)]) abrir(location.hash.slice(1), 'link');
 </script>
 </body>
