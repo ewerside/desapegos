@@ -42,7 +42,7 @@ def colar(img, pos):
 FOTOS = [
     ("watch4-1-g.jpg", -7, (560, 40), 0.5),
     ("lava-e-seca-1-g.jpg", 5, (800, 30), 0.5),
-    ("cortadores-2-g.jpg", -3, (640, 300), 0.5),
+    ("cortadores-1-g.jpg", -3, (640, 300), 0.5),
     ("mochila-pet-1-g.jpg", 6, (890, 310), 0.5),
 ]
 FITAS = [(240, 205, 96, 210), (160, 200, 220, 210)]

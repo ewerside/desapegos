@@ -30,19 +30,6 @@
     "notion": "41cc543df8fd81558f19e8e6637bd6e8"
   },
   {
-    "id": "lava-loucas",
-    "nome": "Lava-louças Brastemp 8 serviços",
-    "preco": "R$ 460",
-    "resumo": "127 V, funcionando e em uso até hoje",
-    "descricao": "Lava-louças de bancada Brastemp, linha Ative!, 8 serviços, 127 V. Medidas: 55 x 51 x 63 cm.\nFunciona perfeitamente e está em uso até hoje. Tem marcas de uso e o plástico um pouco amarelado, como nas fotos.\nCestos inteiros, com os dois porta-talheres, e mangueira inclusa. O móvel branco de apoio que aparece nas fotos não vai junto.",
-    "fotos": [
-      "20261120_015125 Lava louças/20261120_015232_629_foto.jpg",
-      "20261120_015125 Lava louças/20261120_015232_628_foto.jpg",
-      "20261120_015125 Lava louças/20261120_015232_630_foto.jpg"
-    ],
-    "notion": "41ec543df8fd81b68966f8e50bf4a365"
-  },
-  {
     "id": "suporte-toalha",
     "nome": "Suporte de toalha para box de correr (par)",
     "preco": "R$ 30 o par",
@@ -123,9 +110,9 @@
   {
     "id": "pratos",
     "nome": "Conjunto 5 pratos de coleção Franklin Mint",
-    "preco": "R$ 240 os 5",
+    "preco": "R$ 200 os 5",
     "resumo": "Porcelana pintada, para pendurar na parede",
-    "descricao": "Cinco pratos decorativos de porcelana Franklin Mint, de edição limitada e numerados, com borda dourada. Feitos para pendurar na parede.\nPinturas de tema indígena norte-americano, dos artistas Hermon Adams, Paul Calle e Gary Ampel.\nR$ 240 pelos 5 juntos. O de fundo azul, com os lobos, tem um pequeno lascado na borda.",
+    "descricao": "Cinco pratos decorativos de porcelana Franklin Mint, de edição limitada e numerados, com borda dourada. Feitos para pendurar na parede.\nPinturas de tema indígena norte-americano, dos artistas Hermon Adams, Paul Calle e Gary Ampel.\nR$ 200 pelos 5 juntos. O de fundo azul, com os lobos, tem um pequeno lascado na borda.",
     "fotos": [
       "Pratos arte indígena/grupo_pratos_colagem_5.jpg",
       "Pratos arte indígena/20261120_014519_570_foto.jpg",
@@ -144,8 +131,8 @@
     "resumo": "Alumínio, novos na caixa, formatos de Natal",
     "descricao": "Kit com 12 cortadores de biscoito em alumínio, novos, nunca usados, na caixa original com folheto.\nFormatos: árvore de Natal, boneco de gengibre, floco de neve, estrela, rena, girafa, cenoura, círculo, retângulo, nuvem e mais dois bichinhos.\nBom para biscoitos de Natal, massinha e confeitaria.",
     "fotos": [
-      "Cortadores/1.jpg",
       "Cortadores/2.jpg",
+      "Cortadores/1.jpg",
       "Cortadores/3.jpg"
     ],
     "notion": "424c543df8fd8177a36ee8cde8d1b837"
@@ -176,6 +163,19 @@
       "Ssd nvme 128GB/20261119_181236_529_foto.jpg"
     ],
     "notion": "41dc543df8fd81b0afdbecce8d7daa3d"
+  },
+  {
+    "id": "lava-loucas",
+    "nome": "Lava-louças Brastemp 8 serviços",
+    "preco": "R$ 460",
+    "resumo": "127 V, funcionando e em uso até hoje",
+    "descricao": "Lava-louças de bancada Brastemp, linha Ative!, 8 serviços, 127 V. Medidas: 55 x 51 x 63 cm.\nFunciona perfeitamente e está em uso até hoje. Tem marcas de uso e o plástico um pouco amarelado, como nas fotos.\nCestos inteiros, com os dois porta-talheres, e mangueira inclusa. O móvel branco de apoio que aparece nas fotos não vai junto.",
+    "fotos": [
+      "20261120_015125 Lava louças/20261120_015232_629_foto.jpg",
+      "20261120_015125 Lava louças/20261120_015232_628_foto.jpg",
+      "20261120_015125 Lava louças/20261120_015232_630_foto.jpg"
+    ],
+    "notion": "41ec543df8fd81b68966f8e50bf4a365"
   },
   {
     "id": "traxxas",
