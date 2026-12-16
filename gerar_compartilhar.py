@@ -1,12 +1,17 @@
 """Gera compartilhar.jpg (1200 x 630), a imagem que aparece quando o link é colado no WhatsApp.
 
-Uso: python gerar_compartilhar.py PASTA_DAS_FOTOS_ORIGINAIS PASTA_DA_FONTE_SHANTELL
+Uso: python gerar_compartilhar.py PASTA_DA_FONTE_SHANTELL
+As fotos saem de fotos/ (as grandes, já reduzidas por gerar.py), então rode gerar.py antes.
+Ponha aqui só item que está na página; item vendido sai daqui também.
+Depois de gerar, suba o ?v= do og:image em modelo.html, para o WhatsApp não mostrar a imagem antiga.
 """
+import os
 import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-ORIGEM, FONTE = sys.argv[1], sys.argv[2]
+FONTE = sys.argv[1]
+RAIZ = os.path.dirname(os.path.abspath(__file__))
 W, H = 1200, 630
 TINTA = (34, 50, 77)
 fb = ImageFont.truetype(FONTE + "/Shantell_Sans-Normal-ExtraBold.otf", 78)
@@ -33,17 +38,19 @@ def colar(img, pos):
     bg.alpha_composite(img, pos)
 
 
+# (foto em fotos/, giro, posição, foco do recorte quadrado: 0 = esquerda/topo, 0.5 = centro, 1 = direita/base)
 FOTOS = [
-    ("Samsung Galaxy smartwatch4/20261121_032349_703_foto.jpg", -7, (560, 40)),
-    ("máquina de lavar Samsung/20261117_171900_37_foto.jpg", 5, (800, 30)),
-    ("carrinho controle remoto Traxxas/20261117_193509_169_foto.jpg", -3, (640, 300)),
-    ("panela elétrica morphy richards e acessórios/20261117_201024_229_foto.jpg", 6, (890, 310)),
+    ("watch4-1-g.jpg", -7, (560, 40), 0.5),
+    ("lava-e-seca-1-g.jpg", 5, (800, 30), 0.5),
+    ("cortadores-2-g.jpg", -3, (640, 300), 0.5),
+    ("mochila-pet-1-g.jpg", 6, (890, 310), 0.5),
 ]
 FITAS = [(240, 205, 96, 210), (160, 200, 220, 210)]
-for i, (f, giro, pos) in enumerate(FOTOS):
-    im = ImageOps.exif_transpose(Image.open(f"{ORIGEM}/{f}")).convert("RGB")
+for i, (f, giro, pos, foco) in enumerate(FOTOS):
+    im = ImageOps.exif_transpose(Image.open(os.path.join(RAIZ, "fotos", f))).convert("RGB")
     s = min(im.size)
-    im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((230, 230))
+    x0, y0 = int((im.width - s) * foco), int((im.height - s) * foco)
+    im = im.crop((x0, y0, x0 + s, y0 + s)).resize((230, 230), Image.LANCZOS)
     nota = Image.new("RGBA", (254, 280), (255, 254, 248, 255))
     nota.paste(im, (12, 12))
     nota.alpha_composite(Image.new("RGBA", (90, 26), FITAS[i % 2]), (82, 0))
@@ -67,5 +74,5 @@ db = ImageDraw.Draw(bilhete)
 for k, t in enumerate(linhas):
     db.text((22, 14 + 44 * k), t, font=fm, fill=TINTA)
 colar(bilhete.rotate(-1.5, expand=True, resample=Image.BICUBIC), (70, 392))
-bg.convert("RGB").save("compartilhar.jpg", quality=88)
+bg.convert("RGB").save(os.path.join(RAIZ, "compartilhar.jpg"), quality=88)
 print("compartilhar.jpg gerado")
