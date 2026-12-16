@@ -8,7 +8,6 @@ para a janela de detalhes e uma média (720 px) para o cartão.
 import html
 import json
 import os
-import shutil
 import sys
 
 from PIL import Image, ImageOps
@@ -32,16 +31,33 @@ fora = [it["id"] for it in itens if sit["situacao"].get(it["notion"]) in ("Vendi
 if fora:
     print("fora da página (vendido ou cancelado no Notion):", ", ".join(fora))
 itens = [it for it in itens if it["id"] not in fora]
+# Foto com original na pasta: reduz de novo. Sem original: reaproveita a reduzida que já
+# está em fotos/ (assim dá para acrescentar um item sem ter as fotos de todos à mão).
+# Sem nenhuma das duas, para. Reduzida que nenhum item usa é apagada.
 pasta = os.path.join(RAIZ, "fotos")
-shutil.rmtree(pasta, ignore_errors=True)
-os.makedirs(pasta)
+os.makedirs(pasta, exist_ok=True)
+usadas = set()
+reaproveitadas = []
 for it in itens:
     it["arquivos"] = []
     for i, rel in enumerate(it["fotos"], 1):
         base = f"{it['id']}-{i}"
+        tem_original = os.path.exists(os.path.join(ORIGEM, rel))
         for suf, lado in TAMANHOS.items():
-            reduzir(rel, os.path.join(pasta, f"{base}-{suf}.jpg"), lado)
+            destino = os.path.join(pasta, f"{base}-{suf}.jpg")
+            if tem_original:
+                reduzir(rel, destino, lado)
+            elif not os.path.exists(destino):
+                sys.exit(f"falta a foto {rel}: nem o original em {ORIGEM} nem {destino}")
+            usadas.add(os.path.basename(destino))
+        if not tem_original:
+            reaproveitadas.append(base)
         it["arquivos"].append(base)
+for nome in os.listdir(pasta):
+    if nome not in usadas:
+        os.remove(os.path.join(pasta, nome))
+if reaproveitadas:
+    print("reaproveitadas de fotos/ (sem original na pasta):", ", ".join(reaproveitadas))
 
 e = html.escape
 
