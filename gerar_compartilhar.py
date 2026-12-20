@@ -40,7 +40,7 @@ def colar(img, pos):
 
 # (foto em fotos/, giro, posição, foco do recorte quadrado: 0 = esquerda/topo, 0.5 = centro, 1 = direita/base)
 FOTOS = [
-    ("watch4-1-g.jpg", -7, (560, 40), 0.5),
+    ("projetor-1-g.jpg", -7, (560, 40), 0.5),
     ("lava-e-seca-1-g.jpg", 5, (800, 30), 0.5),
     ("cortadores-1-g.jpg", -3, (640, 300), 0.5),
     ("mochila-pet-1-g.jpg", 6, (890, 310), 0.5),
