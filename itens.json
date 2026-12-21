@@ -1,221 +1,236 @@
 [
-  {
-    "id": "watch4",
-    "nome": "Smartwatch Samsung Galaxy Watch4",
-    "preco": "R$ 310",
-    "resumo": "40 mm, preto, com caixa e carregador",
-    "descricao": "Samsung Galaxy Watch4 de 40 mm, versão Bluetooth, preto, com a pulseira original.\nMede passos, batimentos, sono e treinos, e mostra as notificações do celular (funciona com Android).\nVai com a caixa e o carregador. Tem marcas leves de uso e está tudo funcionando.",
-    "fotos": [
-      "Samsung Galaxy smartwatch4/20261121_032349_703_foto.jpg",
-      "Samsung Galaxy smartwatch4/20261121_032349_700_foto.jpg",
-      "Samsung Galaxy smartwatch4/20261121_032349_699_foto.jpg",
-      "Samsung Galaxy smartwatch4/20261121_032349_702_foto.jpg"
-    ],
-    "notion": "41fc543df8fd81e184cef4cafd02fd90"
-  },
-  {
-    "id": "lava-e-seca",
-    "nome": "Lava e seca Samsung Smart 13 kg inox",
-    "preco": "R$ 2.700",
-    "resumo": "Inox, 127 V, controle pelo celular",
-    "descricao": "Lava e seca Samsung WD13T Smart, 13 kg, 127 V, cor inox. Dá para ligar e acompanhar a lavagem pelo celular, no aplicativo SmartThings.\nComprada em outubro de 2024 e funcionando. Lava e seca no mesmo ciclo, então dispensa a secadora separada.\nVai com o manual e a capa protetora.",
-    "fotos": [
-      "máquina de lavar Samsung/20261117_171900_37_foto.jpg",
-      "máquina de lavar Samsung/20261117_171900_38_foto.jpg",
-      "máquina de lavar Samsung/edicao_20261117_224738_410_foto.jpg",
-      "máquina de lavar Samsung/edicao_20261117_224738_412_foto.jpg",
-      "máquina de lavar Samsung/edicao_20261117_224738_413_foto.jpg",
-      "máquina de lavar Samsung/edicao_20261119_175118_489_foto.jpg"
-    ],
-    "notion": "41cc543df8fd81558f19e8e6637bd6e8"
-  },
-  {
-    "id": "suporte-toalha",
-    "nome": "Suporte de toalha para box de correr (par)",
-    "preco": "R$ 30 o par",
-    "resumo": "Preto, pendura no alto da porta, sem furar",
-    "descricao": "Par de suportes de toalha que se penduram no alto da porta do box de correr, sem furar nada. Metal preto fosco, com barra para a toalha e dois ganchos.\nMedidas: 44 cm de largura e 5,5 cm de abertura no gancho. Vale conferir a espessura da porta do seu box.\nPouco uso, em ótimo estado. R$ 30 pelos dois.",
-    "fotos": [
-      "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1203_foto.jpg",
-      "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1202_foto.jpg",
-      "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1201_foto.jpg"
-    ],
-    "notion": "431c543df8fd81c199c9c8c692f178a3"
-  },
-  {
-    "id": "mochila-pet",
-    "nome": "Mochila de transporte pet Sherpa 2 em 1",
-    "preco": "R$ 180",
-    "resumo": "Para gato ou cachorro pequeno, usada uma vez",
-    "descricao": "Mochila e bolsa de transporte Sherpa 2 em 1, tamanho M, cinza. Para gato ou cachorro pequeno.\nTelas de ventilação na frente e nas laterais, aberturas com zíper no alto e na frente, bolsos laterais, alças de ombro acolchoadas, alça de mão e pés de borracha na base.\nUsada uma única vez, em estado de nova.",
-    "fotos": [
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1216_foto.jpg",
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1214_foto.jpg",
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1215_foto.jpg",
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1217_foto.jpg",
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1222_foto.jpg",
-      "20261209_003125 Mochila de transporte para gato/20261209_003158_1219_foto.jpg"
-    ],
-    "notion": "431c543df8fd81a49db8d047ce65e597"
-  },
-  {
-    "id": "panela",
-    "nome": "Panela multifuncional Morphy Richards, marca britânica, 6 em 1",
-    "preco": "R$ 280",
-    "resumo": "Nova, importada, 6 peças que se trocam",
-    "descricao": "Panela elétrica multifuncional Morphy Richards (modelo MR9088), nova e nunca usada; só a caixa foi aberta. A Morphy Richards é uma marca britânica de eletrodomésticos, fundada em 1936, e esta unidade é importada.\nSão 6 peças que se trocam: chapa lisa, chapa grelha, forma de bolinhos, forma redonda para ovos e panquecas, panela funda e cesto para cozinhar no vapor. Potência de 1.400 W.\nAtenção: esta é a versão vendida na China, então é 220 V e o plugue é chinês. Precisa de uma tomada 220 V. O adaptador para a tomada brasileira vai junto.",
-    "fotos": [
-      "panela elétrica morphy richards e acessórios/20261117_201024_229_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_201024_227_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_201024_225_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_201024_223_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_201024_222_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_200941_210_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_200941_211_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_201024_226_foto.jpg",
-      "panela elétrica morphy richards e acessórios/20261117_200941_205_foto.jpg"
-    ],
-    "notion": "41cc543df8fd81a2b116f3deb2b3a415"
-  },
-  {
-    "id": "projetor",
-    "nome": "Projetor Intelbras Full HD com Wi-Fi",
-    "preco": "R$ 1.200",
-    "resumo": "Pouquíssimo usado, com caixa e controle",
-    "descricao": "Projetor Intelbras PFL6430 Full HD, 550 lumens ANSI, Wi-Fi 6 e Bluetooth, dois alto-falantes de 5 W, foco automático e duas entradas HDMI 2.0. Bom para filme e jogo na parede da sala ou do quarto, com som próprio.\nPouquíssimo usado, em excelente estado. Vai com controle remoto, caixa, manual, fonte, cabo HDMI e capa da lente.",
-    "fotos": [
-      "20261117_183159 projetor/20261117_183241_140_foto.jpg",
-      "20261117_183159 projetor/20261117_183241_138_foto.jpg",
-      "20261117_183159 projetor/20261117_183241_141_foto.jpg",
-      "20261117_183159 projetor/20261117_183241_139_foto.jpg",
-      "20261117_183159 projetor/20261117_183241_134_foto.jpg",
-      "20261117_183159 projetor/20261117_183241_133_foto.jpg"
-    ],
-    "notion": "41cc543df8fd8157b51bc11cc5cece73"
-  },
-  {
-    "id": "gaveteiros",
-    "nome": "Gaveteiro com rodinhas e assento Bortolini",
-    "preco": "R$ 79 cada",
-    "resumo": "Tenho 2 iguais, com almofada em cima",
-    "descricao": "Gaveteiro de escritório Bortolini com rodinhas e almofada em cima, que também serve de banquinho. Tem 3 gavetas, a de baixo funda para pastas.\nTenho 2 iguais e vendo separado: R$ 79 cada. Levando os dois juntos, faço por menos.\nNão tenho a chave da fechadura.",
-    "fotos": [
-      "Gaveteiros/20261120_014937_609_foto.jpg",
-      "Gaveteiros/20261120_014937_610_foto.jpg",
-      "Gaveteiros/20261120_014937_611_foto.jpg",
-      "Gaveteiros/20261120_014937_612_foto.jpg"
-    ],
-    "notion": "41ec543df8fd810d9f2dea59432e244f"
-  },
-  {
-    "id": "pratos",
-    "nome": "Conjunto 5 pratos de coleção Franklin Mint",
-    "preco": "R$ 200 os 5",
-    "resumo": "Porcelana pintada, para pendurar na parede",
-    "descricao": "Cinco pratos decorativos de porcelana Franklin Mint, de edição limitada e numerados, com borda dourada. Feitos para pendurar na parede.\nPinturas de tema indígena norte-americano, dos artistas Hermon Adams, Paul Calle e Gary Ampel.\nR$ 200 pelos 5 juntos. O de fundo azul, com os lobos, tem um pequeno lascado na borda.",
-    "fotos": [
-      "Pratos arte indígena/grupo_pratos_colagem_5.jpg",
-      "Pratos arte indígena/20261120_014519_570_foto.jpg",
-      "Pratos arte indígena/20261120_014519_574_foto.jpg",
-      "Pratos arte indígena/20261120_014519_579_foto.jpg",
-      "Pratos arte indígena/20261120_014520_581_foto.jpg",
-      "Pratos arte indígena/20261120_014519_573_foto.jpg",
-      "Pratos arte indígena/20261120_014519_575_foto.jpg"
-    ],
-    "notion": "41ec543df8fd81cb836aed3526785b49"
-  },
-  {
-    "id": "cortadores",
-    "nome": "Kit 12 cortadores de biscoito",
-    "preco": "R$ 17",
-    "resumo": "Alumínio, novos na caixa, formatos de Natal",
-    "descricao": "Kit com 12 cortadores de biscoito em alumínio, novos, nunca usados, na caixa original com folheto.\nFormatos: árvore de Natal, boneco de gengibre, floco de neve, estrela, rena, girafa, cenoura, círculo, retângulo, nuvem e mais dois bichinhos.\nBom para biscoitos de Natal, massinha e confeitaria.",
-    "fotos": [
-      "Cortadores/2.jpg",
-      "Cortadores/1.jpg",
-      "Cortadores/3.jpg"
-    ],
-    "notion": "424c543df8fd8177a36ee8cde8d1b837"
-  },
-  {
-    "id": "cabo",
-    "nome": "Cabo de rede para internet",
-    "preco": "R$ 50",
-    "resumo": "Caixa de 305 m já aberta, sobra bastante",
-    "descricao": "Cabo de rede para levar a internet do roteador até outro cômodo: a TV, o videogame, o computador do escritório ou um ponto de wi-fi no quarto do fundo. Pelo cabo, a conexão fica mais estável que pelo wi-fi.\nA caixa original é de 305 m e já foi aberta; não medi quanto sobrou, mas é bastante cabo.\nVem sem os conectores nas pontas: quem instala coloca na hora.",
-    "fotos": [
-      "Cabo internet/20261121_175051_725_foto.jpg",
-      "Cabo internet/20261121_175051_728_foto.jpg",
-      "Cabo internet/20261121_175051_727_foto.jpg",
-      "Cabo internet/20261121_175051_726_foto.jpg"
-    ],
-    "notion": "41fc543df8fd81ff9796ea38e26066a7"
-  },
-  {
-    "id": "ssd",
-    "nome": "SSD de 128 GB para notebook ou Steam Deck",
-    "preco": "R$ 115",
-    "resumo": "Western Digital, formato pequeno M.2 2230",
-    "descricao": "SSD Western Digital de 128 GB, no formato pequeno M.2 2230. É o tipo usado em alguns notebooks finos, no Surface e no Steam Deck.\nAntes de comprar, confira se o seu aparelho usa esse formato.",
-    "fotos": [
-      "Ssd nvme 128GB/20261119_181236_530_foto.jpg",
-      "Ssd nvme 128GB/20261119_181236_528_foto.jpg",
-      "Ssd nvme 128GB/20261119_181236_529_foto.jpg"
-    ],
-    "notion": "41dc543df8fd81b0afdbecce8d7daa3d"
-  },
-  {
-    "id": "lava-loucas",
-    "nome": "Lava-louças Brastemp 8 serviços",
-    "preco": "R$ 400",
-    "resumo": "127 V, funcionando e em uso até hoje",
-    "descricao": "Lava-louças de bancada Brastemp, linha Ative!, 8 serviços, 127 V. Medidas: 55 x 51 x 63 cm.\nFunciona perfeitamente e está em uso até hoje. Tem marcas de uso e o plástico um pouco amarelado, como nas fotos.\nCestos inteiros, com os dois porta-talheres, e mangueira inclusa. O móvel branco de apoio que aparece nas fotos não vai junto.",
-    "fotos": [
-      "20261120_015125 Lava louças/20261120_015232_629_foto.jpg",
-      "20261120_015125 Lava louças/20261120_015232_628_foto.jpg",
-      "20261120_015125 Lava louças/20261120_015232_630_foto.jpg"
-    ],
-    "notion": "41ec543df8fd81b68966f8e50bf4a365"
-  },
-  {
-    "id": "traxxas",
-    "nome": "Traxxas Slash 2WD, carro RC de hobby",
-    "preco": "R$ 1.500",
-    "resumo": "Elétrico, escala 1/10, completo com rádio",
-    "descricao": "Traxxas Slash 2WD, carro de controle remoto de hobby (RC) da Traxxas, marca americana referência no segmento. Elétrico, escala 1/10, bem maior e mais rápido que um carrinho de brinquedo.\nVai completo: rádio, baterias e carregador.\nFoi pouquíssimo usado e está funcionando.",
-    "fotos": [
-      "carrinho controle remoto Traxxas/20261117_193509_169_foto.jpg",
-      "carrinho controle remoto Traxxas/20261117_193509_168_foto.jpg",
-      "carrinho controle remoto Traxxas/20261117_193509_167_foto.jpg",
-      "carrinho controle remoto Traxxas/20261117_200431_180_foto.jpg",
-      "carrinho controle remoto Traxxas/20261117_200431_181_foto.jpg",
-      "carrinho controle remoto Traxxas/20261117_200431_182_foto.jpg"
-    ],
-    "notion": "41cc543df8fd81f88124df1586b64cba"
-  },
-  {
-    "id": "giz",
-    "nome": "Giz de calçada Crayola",
-    "preco": "R$ 25",
-    "resumo": "Caixa com 48 gizes laváveis",
-    "descricao": "Caixa com 48 gizes de calçada Crayola, coloridos e laváveis, para as crianças desenharem no chão do playground. Sai com água.",
-    "fotos": [
-      "caixa de giz/20261117_202022_281_foto.jpg",
-      "caixa de giz/20261117_202022_279_foto.jpg",
-      "caixa de giz/20261117_202022_280_foto.jpg"
-    ],
-    "notion": "41cc543df8fd81e9af89ed0a8057b4e3"
-  },
-  {
-    "id": "luva",
-    "nome": "Luva de beisebol Rawlings",
-    "preco": "R$ 55",
-    "resumo": "Tamanho adulto, 13 polegadas",
-    "descricao": "Luva de beisebol e softbol Rawlings, modelo RSB130GB, tamanho adulto (13 polegadas).",
-    "fotos": [
-      "luve de beiseball/20261117_200658_196_foto.jpg",
-      "luve de beiseball/20261117_200658_195_foto.jpg"
-    ],
-    "notion": "41cc543df8fd81cdae60f212bd53a0df"
-  }
+ {
+  "id": "galaxy-book4",
+  "nome": "Notebook Samsung Galaxy Book4 i3",
+  "preco": "R$ 2.500",
+  "resumo": "8 GB, SSD 256 GB, tela 15,6\", com garantia",
+  "descricao": "Samsung Galaxy Book4 com Intel Core i3-1315U (13ª geração), 8 GB de RAM, SSD de 256 GB, tela de 15,6\" Full HD IPS e Windows 11 Home.\nComprado novo em maio de 2026, em perfeito estado e sem nenhum defeito. Tem garantia Samsung até maio de 2027, com nota fiscal.\nVai com carregador e caixa original.",
+  "fotos": [
+   "galaxy-book4/1-aberto.jpg",
+   "galaxy-book4/2-tampa.jpg",
+   "galaxy-book4/3-base.jpg",
+   "galaxy-book4/5-etiqueta.jpg",
+   "galaxy-book4/4-caixa.jpg"
+  ],
+  "notion": "43dc543df8fd817e860ce4718962a1a4"
+ },
+ {
+  "id": "watch4",
+  "nome": "Smartwatch Samsung Galaxy Watch4",
+  "preco": "R$ 310",
+  "resumo": "40 mm, preto, com caixa e carregador",
+  "descricao": "Samsung Galaxy Watch4 de 40 mm, versão Bluetooth, preto, com a pulseira original.\nMede passos, batimentos, sono e treinos, e mostra as notificações do celular (funciona com Android).\nVai com a caixa e o carregador. Tem marcas leves de uso e está tudo funcionando.",
+  "fotos": [
+   "Samsung Galaxy smartwatch4/20261121_032349_703_foto.jpg",
+   "Samsung Galaxy smartwatch4/20261121_032349_700_foto.jpg",
+   "Samsung Galaxy smartwatch4/20261121_032349_699_foto.jpg",
+   "Samsung Galaxy smartwatch4/20261121_032349_702_foto.jpg"
+  ],
+  "notion": "41fc543df8fd81e184cef4cafd02fd90"
+ },
+ {
+  "id": "lava-e-seca",
+  "nome": "Lava e seca Samsung Smart 13 kg inox",
+  "preco": "R$ 2.700",
+  "resumo": "Inox, 127 V, controle pelo celular",
+  "descricao": "Lava e seca Samsung WD13T Smart, 13 kg, 127 V, cor inox. Dá para ligar e acompanhar a lavagem pelo celular, no aplicativo SmartThings.\nComprada em outubro de 2024 e funcionando. Lava e seca no mesmo ciclo, então dispensa a secadora separada.\nVai com o manual e a capa protetora.",
+  "fotos": [
+   "máquina de lavar Samsung/20261117_171900_37_foto.jpg",
+   "máquina de lavar Samsung/20261117_171900_38_foto.jpg",
+   "máquina de lavar Samsung/edicao_20261117_224738_410_foto.jpg",
+   "máquina de lavar Samsung/edicao_20261117_224738_412_foto.jpg",
+   "máquina de lavar Samsung/edicao_20261117_224738_413_foto.jpg",
+   "máquina de lavar Samsung/edicao_20261119_175118_489_foto.jpg"
+  ],
+  "notion": "41cc543df8fd81558f19e8e6637bd6e8"
+ },
+ {
+  "id": "suporte-toalha",
+  "nome": "Suporte de toalha para box de correr (par)",
+  "preco": "R$ 30 o par",
+  "resumo": "Preto, pendura no alto da porta, sem furar",
+  "descricao": "Par de suportes de toalha que se penduram no alto da porta do box de correr, sem furar nada. Metal preto fosco, com barra para a toalha e dois ganchos.\nMedidas: 44 cm de largura e 5,5 cm de abertura no gancho. Vale conferir a espessura da porta do seu box.\nPouco uso, em ótimo estado. R$ 30 pelos dois.",
+  "fotos": [
+   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1203_foto.jpg",
+   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1202_foto.jpg",
+   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1201_foto.jpg"
+  ],
+  "notion": "431c543df8fd81c199c9c8c692f178a3"
+ },
+ {
+  "id": "mochila-pet",
+  "nome": "Mochila de transporte pet Sherpa 2 em 1",
+  "preco": "R$ 180",
+  "resumo": "Para gato ou cachorro pequeno, usada uma vez",
+  "descricao": "Mochila e bolsa de transporte Sherpa 2 em 1, tamanho M, cinza. Para gato ou cachorro pequeno.\nTelas de ventilação na frente e nas laterais, aberturas com zíper no alto e na frente, bolsos laterais, alças de ombro acolchoadas, alça de mão e pés de borracha na base.\nUsada uma única vez, em estado de nova.",
+  "fotos": [
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1216_foto.jpg",
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1214_foto.jpg",
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1215_foto.jpg",
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1217_foto.jpg",
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1222_foto.jpg",
+   "20261209_003125 Mochila de transporte para gato/20261209_003158_1219_foto.jpg"
+  ],
+  "notion": "431c543df8fd81a49db8d047ce65e597"
+ },
+ {
+  "id": "panela",
+  "nome": "Panela multifuncional Morphy Richards, marca britânica, 6 em 1",
+  "preco": "R$ 280",
+  "resumo": "Nova, importada, 6 peças que se trocam",
+  "descricao": "Panela elétrica multifuncional Morphy Richards (modelo MR9088), nova e nunca usada; só a caixa foi aberta. A Morphy Richards é uma marca britânica de eletrodomésticos, fundada em 1936, e esta unidade é importada.\nSão 6 peças que se trocam: chapa lisa, chapa grelha, forma de bolinhos, forma redonda para ovos e panquecas, panela funda e cesto para cozinhar no vapor. Potência de 1.400 W.\nAtenção: esta é a versão vendida na China, então é 220 V e o plugue é chinês. Precisa de uma tomada 220 V. O adaptador para a tomada brasileira vai junto.",
+  "fotos": [
+   "panela elétrica morphy richards e acessórios/20261117_201024_229_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_201024_227_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_201024_225_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_201024_223_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_201024_222_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_200941_210_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_200941_211_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_201024_226_foto.jpg",
+   "panela elétrica morphy richards e acessórios/20261117_200941_205_foto.jpg"
+  ],
+  "notion": "41cc543df8fd81a2b116f3deb2b3a415"
+ },
+ {
+  "id": "projetor",
+  "nome": "Projetor Intelbras Full HD com Wi-Fi",
+  "preco": "R$ 1.200",
+  "resumo": "Pouquíssimo usado, com caixa e controle",
+  "descricao": "Projetor Intelbras PFL6430 Full HD, 550 lumens ANSI, Wi-Fi 6 e Bluetooth, dois alto-falantes de 5 W, foco automático e duas entradas HDMI 2.0. Bom para filme e jogo na parede da sala ou do quarto, com som próprio.\nPouquíssimo usado, em excelente estado. Vai com controle remoto, caixa, manual, fonte, cabo HDMI e capa da lente.",
+  "fotos": [
+   "20261117_183159 projetor/20261117_183241_140_foto.jpg",
+   "20261117_183159 projetor/20261117_183241_138_foto.jpg",
+   "20261117_183159 projetor/20261117_183241_141_foto.jpg",
+   "20261117_183159 projetor/20261117_183241_139_foto.jpg",
+   "20261117_183159 projetor/20261117_183241_134_foto.jpg",
+   "20261117_183159 projetor/20261117_183241_133_foto.jpg"
+  ],
+  "notion": "41cc543df8fd8157b51bc11cc5cece73"
+ },
+ {
+  "id": "gaveteiros",
+  "nome": "Gaveteiro com rodinhas e assento Bortolini",
+  "preco": "R$ 79 cada",
+  "resumo": "Tenho 2 iguais, com almofada em cima",
+  "descricao": "Gaveteiro de escritório Bortolini com rodinhas e almofada em cima, que também serve de banquinho. Tem 3 gavetas, a de baixo funda para pastas.\nTenho 2 iguais e vendo separado: R$ 79 cada. Levando os dois juntos, faço por menos.\nNão tenho a chave da fechadura.",
+  "fotos": [
+   "Gaveteiros/20261120_014937_609_foto.jpg",
+   "Gaveteiros/20261120_014937_610_foto.jpg",
+   "Gaveteiros/20261120_014937_611_foto.jpg",
+   "Gaveteiros/20261120_014937_612_foto.jpg"
+  ],
+  "notion": "41ec543df8fd810d9f2dea59432e244f"
+ },
+ {
+  "id": "pratos",
+  "nome": "Conjunto 5 pratos de coleção Franklin Mint",
+  "preco": "R$ 200 os 5",
+  "resumo": "Porcelana pintada, para pendurar na parede",
+  "descricao": "Cinco pratos decorativos de porcelana Franklin Mint, de edição limitada e numerados, com borda dourada. Feitos para pendurar na parede.\nPinturas de tema indígena norte-americano, dos artistas Hermon Adams, Paul Calle e Gary Ampel.\nR$ 200 pelos 5 juntos. O de fundo azul, com os lobos, tem um pequeno lascado na borda.",
+  "fotos": [
+   "Pratos arte indígena/grupo_pratos_colagem_5.jpg",
+   "Pratos arte indígena/20261120_014519_570_foto.jpg",
+   "Pratos arte indígena/20261120_014519_574_foto.jpg",
+   "Pratos arte indígena/20261120_014519_579_foto.jpg",
+   "Pratos arte indígena/20261120_014520_581_foto.jpg",
+   "Pratos arte indígena/20261120_014519_573_foto.jpg",
+   "Pratos arte indígena/20261120_014519_575_foto.jpg"
+  ],
+  "notion": "41ec543df8fd81cb836aed3526785b49"
+ },
+ {
+  "id": "cortadores",
+  "nome": "Kit 12 cortadores de biscoito",
+  "preco": "R$ 17",
+  "resumo": "Alumínio, novos na caixa, formatos de Natal",
+  "descricao": "Kit com 12 cortadores de biscoito em alumínio, novos, nunca usados, na caixa original com folheto.\nFormatos: árvore de Natal, boneco de gengibre, floco de neve, estrela, rena, girafa, cenoura, círculo, retângulo, nuvem e mais dois bichinhos.\nBom para biscoitos de Natal, massinha e confeitaria.",
+  "fotos": [
+   "Cortadores/2.jpg",
+   "Cortadores/1.jpg",
+   "Cortadores/3.jpg"
+  ],
+  "notion": "424c543df8fd8177a36ee8cde8d1b837"
+ },
+ {
+  "id": "cabo",
+  "nome": "Cabo de rede para internet",
+  "preco": "R$ 50",
+  "resumo": "Caixa de 305 m já aberta, sobra bastante",
+  "descricao": "Cabo de rede para levar a internet do roteador até outro cômodo: a TV, o videogame, o computador do escritório ou um ponto de wi-fi no quarto do fundo. Pelo cabo, a conexão fica mais estável que pelo wi-fi.\nA caixa original é de 305 m e já foi aberta; não medi quanto sobrou, mas é bastante cabo.\nVem sem os conectores nas pontas: quem instala coloca na hora.",
+  "fotos": [
+   "Cabo internet/20261121_175051_725_foto.jpg",
+   "Cabo internet/20261121_175051_728_foto.jpg",
+   "Cabo internet/20261121_175051_727_foto.jpg",
+   "Cabo internet/20261121_175051_726_foto.jpg"
+  ],
+  "notion": "41fc543df8fd81ff9796ea38e26066a7"
+ },
+ {
+  "id": "ssd",
+  "nome": "SSD de 128 GB para notebook ou Steam Deck",
+  "preco": "R$ 115",
+  "resumo": "Western Digital, formato pequeno M.2 2230",
+  "descricao": "SSD Western Digital de 128 GB, no formato pequeno M.2 2230. É o tipo usado em alguns notebooks finos, no Surface e no Steam Deck.\nAntes de comprar, confira se o seu aparelho usa esse formato.",
+  "fotos": [
+   "Ssd nvme 128GB/20261119_181236_530_foto.jpg",
+   "Ssd nvme 128GB/20261119_181236_528_foto.jpg",
+   "Ssd nvme 128GB/20261119_181236_529_foto.jpg"
+  ],
+  "notion": "41dc543df8fd81b0afdbecce8d7daa3d"
+ },
+ {
+  "id": "lava-loucas",
+  "nome": "Lava-louças Brastemp 8 serviços",
+  "preco": "R$ 400",
+  "resumo": "127 V, funcionando e em uso até hoje",
+  "descricao": "Lava-louças de bancada Brastemp, linha Ative!, 8 serviços, 127 V. Medidas: 55 x 51 x 63 cm.\nFunciona perfeitamente e está em uso até hoje. Tem marcas de uso e o plástico um pouco amarelado, como nas fotos.\nCestos inteiros, com os dois porta-talheres, e mangueira inclusa. O móvel branco de apoio que aparece nas fotos não vai junto.",
+  "fotos": [
+   "20261120_015125 Lava louças/20261120_015232_629_foto.jpg",
+   "20261120_015125 Lava louças/20261120_015232_628_foto.jpg",
+   "20261120_015125 Lava louças/20261120_015232_630_foto.jpg"
+  ],
+  "notion": "41ec543df8fd81b68966f8e50bf4a365"
+ },
+ {
+  "id": "traxxas",
+  "nome": "Traxxas Slash 2WD, carro RC de hobby",
+  "preco": "R$ 1.500",
+  "resumo": "Elétrico, escala 1/10, completo com rádio",
+  "descricao": "Traxxas Slash 2WD, carro de controle remoto de hobby (RC) da Traxxas, marca americana referência no segmento. Elétrico, escala 1/10, bem maior e mais rápido que um carrinho de brinquedo.\nVai completo: rádio, baterias e carregador.\nFoi pouquíssimo usado e está funcionando.",
+  "fotos": [
+   "carrinho controle remoto Traxxas/20261117_193509_169_foto.jpg",
+   "carrinho controle remoto Traxxas/20261117_193509_168_foto.jpg",
+   "carrinho controle remoto Traxxas/20261117_193509_167_foto.jpg",
+   "carrinho controle remoto Traxxas/20261117_200431_180_foto.jpg",
+   "carrinho controle remoto Traxxas/20261117_200431_181_foto.jpg",
+   "carrinho controle remoto Traxxas/20261117_200431_182_foto.jpg"
+  ],
+  "notion": "41cc543df8fd81f88124df1586b64cba"
+ },
+ {
+  "id": "giz",
+  "nome": "Giz de calçada Crayola",
+  "preco": "R$ 25",
+  "resumo": "Caixa com 48 gizes laváveis",
+  "descricao": "Caixa com 48 gizes de calçada Crayola, coloridos e laváveis, para as crianças desenharem no chão do playground. Sai com água.",
+  "fotos": [
+   "caixa de giz/20261117_202022_281_foto.jpg",
+   "caixa de giz/20261117_202022_279_foto.jpg",
+   "caixa de giz/20261117_202022_280_foto.jpg"
+  ],
+  "notion": "41cc543df8fd81e9af89ed0a8057b4e3"
+ },
+ {
+  "id": "luva",
+  "nome": "Luva de beisebol Rawlings",
+  "preco": "R$ 55",
+  "resumo": "Tamanho adulto, 13 polegadas",
+  "descricao": "Luva de beisebol e softbol Rawlings, modelo RSB130GB, tamanho adulto (13 polegadas).",
+  "fotos": [
+   "luve de beiseball/20261117_200658_196_foto.jpg",
+   "luve de beiseball/20261117_200658_195_foto.jpg"
+  ],
+  "notion": "41cc543df8fd81cdae60f212bd53a0df"
+ }
 ]
