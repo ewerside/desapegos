@@ -2,7 +2,7 @@
  {
   "id": "galaxy-book4",
   "nome": "Notebook Samsung Galaxy Book4 i3",
-  "preco": "R$ 2.500",
+  "preco": "R$ 2.190",
   "resumo": "8 GB, SSD 256 GB, tela 15,6\", com garantia",
   "descricao": "Samsung Galaxy Book4 com Intel Core i3-1315U (13ª geração), 8 GB de RAM, SSD de 256 GB, tela de 15,6\" Full HD IPS e Windows 11 Home.\nComprado novo em maio de 2026, em perfeito estado e sem nenhum defeito. Tem garantia Samsung até maio de 2027, com nota fiscal.\nVai com carregador e caixa original.",
   "fotos": [
@@ -45,22 +45,9 @@
   "notion": "41cc543df8fd81558f19e8e6637bd6e8"
  },
  {
-  "id": "suporte-toalha",
-  "nome": "Suporte de toalha para box de correr (par)",
-  "preco": "R$ 30 o par",
-  "resumo": "Preto, pendura no alto da porta, sem furar",
-  "descricao": "Par de suportes de toalha que se penduram no alto da porta do box de correr, sem furar nada. Metal preto fosco, com barra para a toalha e dois ganchos.\nMedidas: 44 cm de largura e 5,5 cm de abertura no gancho. Vale conferir a espessura da porta do seu box.\nPouco uso, em ótimo estado. R$ 30 pelos dois.",
-  "fotos": [
-   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1203_foto.jpg",
-   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1202_foto.jpg",
-   "20261209_002611 Suporte de toalha para porta de box (par)/20261209_002622_1201_foto.jpg"
-  ],
-  "notion": "431c543df8fd81c199c9c8c692f178a3"
- },
- {
   "id": "mochila-pet",
   "nome": "Mochila de transporte pet Sherpa 2 em 1",
-  "preco": "R$ 180",
+  "preco": "R$ 165",
   "resumo": "Para gato ou cachorro pequeno, usada uma vez",
   "descricao": "Mochila e bolsa de transporte Sherpa 2 em 1, tamanho M, cinza. Para gato ou cachorro pequeno.\nTelas de ventilação na frente e nas laterais, aberturas com zíper no alto e na frente, bolsos laterais, alças de ombro acolchoadas, alça de mão e pés de borracha na base.\nUsada uma única vez, em estado de nova.",
   "fotos": [
@@ -76,7 +63,7 @@
  {
   "id": "panela",
   "nome": "Panela multifuncional Morphy Richards, marca britânica, 6 em 1",
-  "preco": "R$ 280",
+  "preco": "R$ 250",
   "resumo": "Nova, importada, 6 peças que se trocam",
   "descricao": "Panela elétrica multifuncional Morphy Richards (modelo MR9088), nova e nunca usada; só a caixa foi aberta. A Morphy Richards é uma marca britânica de eletrodomésticos, fundada em 1936, e esta unidade é importada.\nSão 6 peças que se trocam: chapa lisa, chapa grelha, forma de bolinhos, forma redonda para ovos e panquecas, panela funda e cesto para cozinhar no vapor. Potência de 1.400 W.\nAtenção: esta é a versão vendida na China, então é 220 V e o plugue é chinês. Precisa de uma tomada 220 V. O adaptador para a tomada brasileira vai junto.",
   "fotos": [
@@ -138,19 +125,6 @@
    "Pratos arte indígena/20261120_014519_575_foto.jpg"
   ],
   "notion": "41ec543df8fd81cb836aed3526785b49"
- },
- {
-  "id": "cortadores",
-  "nome": "Kit 12 cortadores de biscoito",
-  "preco": "R$ 17",
-  "resumo": "Alumínio, novos na caixa, formatos de Natal",
-  "descricao": "Kit com 12 cortadores de biscoito em alumínio, novos, nunca usados, na caixa original com folheto.\nFormatos: árvore de Natal, boneco de gengibre, floco de neve, estrela, rena, girafa, cenoura, círculo, retângulo, nuvem e mais dois bichinhos.\nBom para biscoitos de Natal, massinha e confeitaria.",
-  "fotos": [
-   "Cortadores/2.jpg",
-   "Cortadores/1.jpg",
-   "Cortadores/3.jpg"
-  ],
-  "notion": "424c543df8fd8177a36ee8cde8d1b837"
  },
  {
   "id": "cabo",
